@@ -20,4 +20,15 @@ def main():
     print("====================================================")
     print("      SISTEMA DE CONTROL DE CLIENTES - UNAD")
     print("====================================================")
-    
+        # R1: Validar cuántos registros se procesarán (Mínimo 5 por guía)
+    cantidad_sesiones = 0
+    while cantidad_sesiones < 5:
+        try:
+            # Aquí le indicamos al input un texto claro para que frene la consola
+            cantidad_sesiones = int(input("¿Cuántas sesiones va a registrar hoy? (Mínimo 5): "))
+            if cantidad_sesiones < 5:
+                print("Error: La guía del curso exige registrar mínimo 5 sesiones.\n")
+        except ValueError:
+            print("Error: Debe ingresar un número entero válido.\n")
+
+
