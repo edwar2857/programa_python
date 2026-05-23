@@ -90,6 +90,15 @@ def main():
         
         # Llamado al módulo de cálculo
         resultado = calcular_compromiso(duracion_reg, clics_reg)
+        # Impresión organizada
+        print(f"{id_reg:<15}{str(duracion_reg) + 's':<12}{clics_reg:<10}{resultado:<12}")
+        
+    print("----------------------------------------------------")
+    print("Reporte finalizado. Todos los datos fueron procesados.")
+
+# Arrancar la ejecución de la función principal
+if __name__ == "__main__":
+    main()
 
 
 
