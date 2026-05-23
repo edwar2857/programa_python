@@ -82,6 +82,14 @@ def main():
     print("====================================================")
     print(f"{'ID CLIENTE':<15}{'DURACIÓN':<12}{'CLICS':<10}{'COMPROMISO':<12}")
     print("----------------------------------------------------")
+# Recorremos la matriz para enviar los datos a la función y mostrar el reporte
+    for f in range(len(matriz_clientes)):
+        id_reg = matriz_clientes[f][0]
+        duracion_reg = matriz_clientes[f][1]
+        clics_reg = matriz_clientes[f][2]
+        
+        # Llamado al módulo de cálculo
+        resultado = calcular_compromiso(duracion_reg, clics_reg)
 
 
 
