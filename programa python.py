@@ -40,7 +40,29 @@ def main():
     # Ciclo para capturar la información de cada una de las sesiones
     for i in range(cantidad_sesiones):
         print(f"\n[+] Registrando datos del Cliente {i + 1} de {cantidad_sesiones}:")
-        
+                # 1. CAPTURA Y VALIDACIÓN DEL ID
+        id_cliente = -1
+        while id_cliente < 0:
+            try:
+                id_cliente = int(input("   Ingrese el ID del cliente: "))
+                if id_cliente < 0:
+                    print("      Error: El ID debe ser un número positivo.")
+                    id_cliente = -1
+            except ValueError:
+                print("      Error: Ingrese un número entero para el ID.")
+                id_cliente = -1
+
+        # 2. CAPTURA Y VALIDACIÓN DE LA DURACIÓN
+        duracion = -1
+        while duracion < 0:
+            try:
+                duracion = int(input("   Ingrese la Duración (en segundos): "))
+                if duracion < 0:
+                    print("      Error: La duración no puede ser un número negativo.")
+            except ValueError:
+                print("      Error: Ingrese un número entero para los segundos.")
+                duracion = -1
+
 
 
 
