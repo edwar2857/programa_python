@@ -62,6 +62,26 @@ def main():
             except ValueError:
                 print("      Error: Ingrese un número entero para los segundos.")
                 duracion = -1
+        # 3. CAPTURA Y VALIDACIÓN DE LOS CLICS
+        clics = -1
+        while clics < 0:
+            try:
+                clics = int(input("   Ingrese la cantidad de Clics: "))
+                if clics < 0:
+                    print("      Error: Los clics no pueden ser un número negativo.")
+            except ValueError:
+                print("      Error: Ingrese un número entero para los clics.")
+                clics = -1
+        
+        # Guardamos la fila completa en nuestra matriz general
+        matriz_clientes.append([id_cliente, duracion, clics])
+
+    # R5: Generación del informe final con alineación de columnas
+    print("\n====================================================")
+    print("      INFORME FINAL DE COMPROMISO DE CLIENTES")
+    print("====================================================")
+    print(f"{'ID CLIENTE':<15}{'DURACIÓN':<12}{'CLICS':<10}{'COMPROMISO':<12}")
+    print("----------------------------------------------------")
 
 
 
