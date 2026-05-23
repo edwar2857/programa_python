@@ -30,5 +30,17 @@ def main():
                 print("Error: La guía del curso exige registrar mínimo 5 sesiones.\n")
         except ValueError:
             print("Error: Debe ingresar un número entero válido.\n")
+                # Matriz para guardar las filas de datos
+    matriz_clientes = []
+    
+    print("\n----------------------------------------------------")
+    print("      INGRESO DE DATOS OBLIGATORIOS POR TERMINAL")
+    print("----------------------------------------------------")
+    
+    # Ciclo para capturar la información de cada una de las sesiones
+    for i in range(cantidad_sesiones):
+        print(f"\n[+] Registrando datos del Cliente {i + 1} de {cantidad_sesiones}:")
+        
+
 
 
